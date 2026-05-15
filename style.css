@@ -1,0 +1,94 @@
+* {
+    font-family: "Poppins", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1 {
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+}
+
+/* --- Estilos Base (Light Mode) --- */
+.container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #F9FAFB;
+    transition: background-color 0.3s ease;
+}
+
+.profile-card {
+    background-color: white;
+    border: 2px solid #E5E7EB;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    width: 300px;
+    padding: 20px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.profile-image {
+    width: 500px;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin: 0 auto 10px auto;
+    display: block;
+}
+
+.profile-name {
+    font-size: 24px;
+    color: #111827;
+    margin-top: 15px;
+    transition: color 0.3s ease;
+}
+
+button {
+    margin-top: 15px;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 500;
+    display: block;
+    width: 100%;
+    transition: background 0.2s;
+}
+
+.theme-button {
+    background-color: #3b82f6;
+    color: white;
+}
+
+#play-music {
+    background-color: #eab308;
+    color: black;
+}
+
+/* --- Variantes Dark Mode --- */
+.dark.container,
+.dark .container {
+    background-color: #0F172A;
+}
+
+.dark .profile-card {
+    background-color: #1E293B;
+    border-color: #334155;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.4);
+}
+
+.dark .profile-name {
+    color: #F8FAFC;
+}
+
+.dark .profile-description {
+    color: #F8FAFC;
+}
